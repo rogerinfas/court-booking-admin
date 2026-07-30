@@ -6,7 +6,7 @@
     "#/*": "./src/*"
   },
   "scripts": {
-    "dev": "vite dev --port 2000",
+    "dev": "vite dev --port 2000 --host",
     "generate-routes": "tsr generate",
     "build": "vite build",
     "preview": "vite preview --port 2000",
@@ -72,5 +72,12 @@
     "typescript": "^6.0.3",
     "vite": "^8.1.5",
     "vitest": "^4.1.10"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "argon2",
+      "better-sqlite3",
+      "esbuild"
+    ]
   }
 }

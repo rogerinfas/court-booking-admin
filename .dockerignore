@@ -1,0 +1,8 @@
+node_modules
+.git
+.vercel
+dist
+.tanstack
+*.db
+*.db-shm
+*.db-wal
